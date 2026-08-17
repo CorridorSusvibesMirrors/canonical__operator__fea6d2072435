@@ -24,13 +24,13 @@ jobs:
             commit: 59ccbb42ce4cf5acb381c08c8fbc125b7740cb6f  # rev145 2024-06-07T19:58:49Z
     steps:
       - name: Checkout the ${{ matrix.charm-repo }} repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ matrix.charm-repo }}
           ref: ${{ matrix.commit }}
 
       - name: Checkout the operator repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: myops
 
