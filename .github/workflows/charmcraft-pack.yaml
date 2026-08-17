@@ -17,7 +17,7 @@ jobs:
             commit: dbd133466dde59ee64f20a732a8f3d2e560ec3b8  # 2023-07-03T14:09:38Z
     steps:
       - name: Checkout test charm repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ matrix.charm-repo }}
           ref: ${{ matrix.commit }}
